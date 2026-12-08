@@ -29,7 +29,12 @@ def generar_reporte(ruta):
     df_aprobados = aprobados(ruta, 70)
     df_en_riesgo = en_riesgo(ruta, 65, 80)
     df_promedio_por_grupo = promedio_por_grupo(ruta).round(2)
-    return {}
+    return {
+        "estudiantes": len(df_estudiantes),
+        "aprobados": len(df_aprobados),
+        "en_riesgo": df_en_riesgo["nombre"].tolist(),
+        "promedio_por_grupo": df_promedio_por_grupo.to_dict()
+    }
 
 
 if __name__ == "__main__":

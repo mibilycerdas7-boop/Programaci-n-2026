@@ -18,8 +18,7 @@ def en_riesgo(ruta, nota_maxima, asistencia_minima):
     """Estudiantes con promedio y asistencia bajos a la vez."""
     notas = notas_con_promedio(ruta)    # cascada: nivel 6
     filtro = (notas['promedio'] < nota_maxima) & (notas['asistencia'] < asistencia_minima)
-    print(filtro)
-    return notas
+    return notas[filtro]
 
 
 if __name__ == "__main__":

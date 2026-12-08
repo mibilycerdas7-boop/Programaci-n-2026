@@ -18,7 +18,8 @@ def promedio_por_grupo(ruta):
     """Promedio de 'promedio' en cada grupo."""
     notas = notas_con_promedio(ruta)    # cascada: nivel 6
     promedios = notas.groupby("grupo")["promedio"].mean()
-    return None
+    return promedios
+
 
 
 if __name__ == "__main__":

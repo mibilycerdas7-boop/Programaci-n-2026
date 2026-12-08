@@ -15,10 +15,10 @@ import pandas as pd
 notas = pd.read_csv("notas.csv")
 
 # 1. Promedio de la columna examen (complete los dos huecos)
-promedio_examen = notas["tarea"].mean()
+promedio_examen = notas["examen"].mean()
 
 # 2. Ahora usted solo: promedio de la columna tarea
-promedio_tarea = 0      # reemplace el 0 por su código
+promedio_tarea = notas["tarea"].mean()
 
 # 3. Mire los resultados (estas líneas ya están listas)
 print("Examen:", round(promedio_examen, 2))
